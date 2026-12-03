@@ -1,0 +1,12 @@
+<resources>
+
+    <string name="app_name">
+        Auto App Switcher
+    </string>
+
+    <string name="accessibility_description">
+        Layanan untuk berpindah antar aplikasi
+        berdasarkan jadwal rotasi yang dimulai pengguna.
+    </string>
+
+</resources>
